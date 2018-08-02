@@ -6,6 +6,7 @@
 ![](https://image.ibb.co/bZ7kBK/Diagrama_de_Clases.png)
 
 ## Canvas
-![](https://image.ibb.co/fjxVdz/Modelo_canvas_plantilla_word_1.png)
-![](https://image.ibb.co/eBY3yz/Modelo_canvas_plantilla_word_2.png)
-![](https://image.ibb.co/d9ztyz/Modelo_canvas_plantilla_word_3.png)
+![](https://image.ibb.co/fN8pMK/Modelo_canvas_plantilla_word_1.jpg)
+![](https://image.ibb.co/fGM4oz/Modelo_canvas_plantilla_word_2.jpg)
+![](https://image.ibb.co/b6tH8z/Modelo_canvas_plantilla_word_2_1.jpg)
+![](https://image.ibb.co/geM9MK/Modelo_canvas_plantilla_word_3.jpg)
