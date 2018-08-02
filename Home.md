@@ -7,7 +7,7 @@ Una plataforma móvil para ayudarte a encontrar alojamiento durante tus viajes.
 
 MOSA surge a partir de las iniciales de los autores de este proyecto, Anyi, Santiago, Oscar y Mónica. Cuatro estudiantes de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
 
-  ![](https://image.ibb.co/jgN2rK/Whats_App_Image_2018_08_02_at_1_opt.jpg)  ![](https://image.ibb.co/bVoTfe/Whats_App_Image_2018_08_02_at_12_opt_2.jpg)  ![](https://image.ibb.co/jW6jmK/Whats_App_Image_2018_08_02_at_12_opt.jpg)  ![](https://image.ibb.co/ipGW0e/EMPL_PHOTO_GAYDAMRQGEZTINZQGU_2000000000_opt_1.jpg)  
+  ![](https://image.ibb.co/jgN2rK/Whats_App_Image_2018_08_02_at_1_opt.jpg)  ![](https://image.ibb.co/bVoTfe/Whats_App_Image_2018_08_02_at_12_opt_2.jpg)  ![](https://image.ibb.co/jW6jmK/Whats_App_Image_2018_08_02_at_12_opt.jpg)  ![](https://image.ibb.co/ixeCQe/EMPL_PHOTO_GAYDAMRQGEZTINZQGU_2000000000_opt_3.jpg)  
 
 ### Anyi Paola Bustos Ayala 
 
