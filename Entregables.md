@@ -13,3 +13,6 @@
 
 ## Mockups interactivos
 https://pr.to/DBLMSD/ 
+
+## Mockups estáticos 
+https://drive.google.com/file/d/16-azy8au9njB9hzJ8tZ41QtEftQ5s63M/view?usp=sharing
