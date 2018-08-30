@@ -3,7 +3,7 @@
 ![](https://image.ibb.co/nagY8K/OHCasos_Uso_1.jpg)
 
 ## Diagrama de Clases
-![](https://image.ibb.co/hh94yK/Diagrama_de_Clases_4.png)
+![](https://preview.ibb.co/n1bvOU/Diagrama_de_Clases_5.png)
 
 ## Canvas
 ![](https://image.ibb.co/fN8pMK/Modelo_canvas_plantilla_word_1.jpg)
