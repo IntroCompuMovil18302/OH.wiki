@@ -1,9 +1,9 @@
 
 ## Diagrama de Casos de Uso 
-![](https://image.ibb.co/nagY8K/OHCasos_Uso_1.jpg)
+![](https://image.ibb.co/kUv1xq/OHCasos-Uso.png)
 
 ## Diagrama de Clases
-![](https://image.ibb.co/dcLdcp/Diagrama_de_Clases_5.png)
+![](https://image.ibb.co/j0urVA/Diagrama-de-Clases-6.png)
 
 ## Canvas
 ![](https://image.ibb.co/fN8pMK/Modelo_canvas_plantilla_word_1.jpg)
